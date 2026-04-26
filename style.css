@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    background-color: aliceblue;
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    position: relative;
+}
+
+.submit {
+    width: 150px;
+    height: 50px;
+    background-color: green;
+    color: white;
+    font-size: 23px;
+    font-weight: 600;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    margin-top: 335px;
+}
+
+.submit:hover {
+    opacity: 0.9;
+    ;
+    cursor: pointer;
+}
+
+.submit:active {
+    box-shadow: 1px 1px 4px black;
+    border: 2px solid rgb(2, 67, 2);
+}
+
+.pop {
+    width: 475px;
+    height: 350px;
+    background-color: white;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    position: absolute;
+    border: 1px solid black;
+    border-radius: 10px;
+    opacity: 1;
+    transform: scale(1) translateY(200px);
+    transition: transform 0.3s ease, opacity 0.3s ease, top 0.3s ease;
+
+}
+
+.tick {
+    width: 140px;
+    height: 140px;
+    background-color: green;
+    color: white;
+    border-radius: 50%;
+    position: absolute;
+    top: -57px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 75px;
+}
+
+.thanks {
+    font-size: 45px;
+    font-weight: 600;
+    margin-top: 90px;
+}
+
+.msg {
+    color: black;
+    font-size: 22px;
+    font-weight: 500;
+    width: 330px;
+    text-align: center;
+    margin-top: 25px;
+}
+
+.ok {
+    background-color: green;
+    color: white;
+    width: 410px;
+    height: 45px;
+    border: none;
+    border-radius: 5px;
+    font-size: 19px;
+    font-weight: 600;
+    margin-top: 45px;
+    border: 2px solid transparent;
+}
+
+.ok:hover {
+    opacity: 0.9;
+    cursor: pointer;
+}
+
+.ok:active {
+    box-shadow: 1px 1px 4px black;
+    border: 2px solid rgb(12, 73, 1);
+}
+
+.hide {
+    transform: scale(0.1) translateY(-220%);
+    opacity: 0;
+}
